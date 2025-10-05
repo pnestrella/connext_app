@@ -1,0 +1,14 @@
+{
+  "Industries": [
+    { "id": 1, "name": "Retail / Customer Service" },
+    { "id": 2, "name": "Logistics / Delivery" },
+    { "id": 3, "name": "Manufacturing / Production / Operations" },
+    { "id": 4, "name": "Construction / Skilled Trades" },
+    { "id": 5, "name": "Cleaning / Facility Services" },
+    { "id": 6, "name": "Administrative / Office Support" },
+    { "id": 7, "name": "Virtual Assistance / BPO / Online Support" },
+    { "id": 8, "name": "Technical Support / IT Support" },
+    { "id": 9, "name": "Information Technology (Internships / Fresh Grad)" },
+    { "id": 10, "name": "Hospitality / Food Service" }
+  ]
+}
